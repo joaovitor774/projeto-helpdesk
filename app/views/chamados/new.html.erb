@@ -1,0 +1,11 @@
+<% content_for :title, "Novo chamado" %>
+
+<h1>Novo chamado</h1>
+
+<%= render "form", chamado: @chamado %>
+
+<br>
+
+<div>
+  <%= link_to "Voltar", chamados_path, class: "btn btn-outline-secondary mt-3" %>
+</div>
